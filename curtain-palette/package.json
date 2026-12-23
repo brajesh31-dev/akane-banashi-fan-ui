@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-curtain-palette",
+  "version": "0.1.0",
+  "description": "Choose stage curtain colors and stripe widths to produce a live woven swatch.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "curtain-palette.css",
+    "curtain-palette.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "curtain-palette"
+  }
+}
