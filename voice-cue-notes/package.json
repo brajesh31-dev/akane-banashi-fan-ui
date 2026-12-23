@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-voice-cue-notes",
+  "version": "0.1.0",
+  "description": "Keep editable original delivery cue notes and download plain text for rehearsal.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "voice-cue-notes.css",
+    "voice-cue-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "voice-cue-notes"
+  }
+}
