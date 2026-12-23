@@ -1,0 +1,52 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-fan-ui",
+  "version": "0.1.0",
+  "description": "25 independent original illustrated rakugo theater controls inspired by Akane-banashi.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "art",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "story-cue-sequencer",
+    "cue-duration",
+    "rehearsal-windows",
+    "story-beat-cards",
+    "pause-marker",
+    "voice-cue-notes",
+    "program-order",
+    "theater-seat-map",
+    "ticket-count",
+    "audience-entry",
+    "program-print",
+    "accessibility-note-preview",
+    "caption-layout",
+    "calligraphy-proof",
+    "curtain-palette",
+    "tatami-grid",
+    "fan-pattern",
+    "program-border",
+    "stage-banner",
+    "story-card-match",
+    "rehearsal-checklist",
+    "story-index",
+    "event-calendar",
+    "venue-table",
+    "program-bookmarks"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "fan-ui",
+    "rakugo",
+    "theater",
+    "storytelling",
+    "accessibility"
+  ]
+}
