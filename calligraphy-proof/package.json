@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-calligraphy-proof",
+  "version": "0.1.0",
+  "description": "Preview original lettering with different spacing and line direction on a paper proof.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "calligraphy-proof.css",
+    "calligraphy-proof.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "calligraphy-proof"
+  }
+}
