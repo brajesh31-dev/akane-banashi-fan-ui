@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-stage-banner",
+  "version": "0.1.0",
+  "description": "Preview an original stage banner with custom title, background and text position.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "stage-banner.css",
+    "stage-banner.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "stage-banner"
+  }
+}
