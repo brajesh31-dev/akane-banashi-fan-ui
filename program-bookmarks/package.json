@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-program-bookmarks",
+  "version": "0.1.0",
+  "description": "Choose bookmark pages in a sample program, remove them and export an ordered list.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "program-bookmarks.css",
+    "program-bookmarks.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "program-bookmarks"
+  }
+}
