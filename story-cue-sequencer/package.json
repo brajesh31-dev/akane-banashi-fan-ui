@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-story-cue-sequencer",
+  "version": "0.1.0",
+  "description": "Arrange four illustrated original narration cues, set their seconds, and step through the resulting scene program. Restore the previous edit with Undo.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "story-cue-sequencer.css",
+    "story-cue-sequencer.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "story-cue-sequencer"
+  }
+}
