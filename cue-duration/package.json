@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-cue-duration",
+  "version": "0.1.0",
+  "description": "Calculate the full running time of a fictional set from repetitions and interludes.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "cue-duration.css",
+    "cue-duration.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "cue-duration"
+  }
+}
