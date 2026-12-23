@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-pause-marker",
+  "version": "0.1.0",
+  "description": "Place pause markers on an original narrated line and calculate its estimated reading time.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "pause-marker.css",
+    "pause-marker.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "pause-marker"
+  }
+}
