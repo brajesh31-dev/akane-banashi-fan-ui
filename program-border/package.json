@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-program-border",
+  "version": "0.1.0",
+  "description": "Compose a print border with line style, width and ink color.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "program-border.css",
+    "program-border.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "program-border"
+  }
+}
