@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-story-card-match",
+  "version": "0.1.0",
+  "description": "Match the original story symbols in a keyboard-operable memory game.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "story-card-match.css",
+    "story-card-match.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "story-card-match"
+  }
+}
