@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-event-calendar",
+  "version": "0.1.0",
+  "description": "Choose a fictional program date and see the weekday and day-of-month in the calendar card.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "event-calendar.css",
+    "event-calendar.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "event-calendar"
+  }
+}
