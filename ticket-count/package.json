@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-ticket-count",
+  "version": "0.1.0",
+  "description": "Find sample remaining ticket capacity after reservations and walk-ins.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "ticket-count.css",
+    "ticket-count.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "ticket-count"
+  }
+}
