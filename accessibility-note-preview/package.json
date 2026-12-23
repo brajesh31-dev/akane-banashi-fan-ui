@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/akane-banashi-accessibility-note-preview",
+  "version": "0.1.0",
+  "description": "Compose an informational theater access notice from sample services and a free-form note.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "accessibility-note-preview.css",
+    "accessibility-note-preview.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
+    "directory": "accessibility-note-preview"
+  }
+}
