@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/akane-banashi-rehearsal-windows",
   "version": "0.1.0",
-  "description": "Find common sample rehearsal windows by selecting two performers\u2019 available slots.",
+  "description": "Find common sample rehearsal windows by selecting two performers’ available slots.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -15,5 +15,6 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
     "directory": "rehearsal-windows"
-  }
+  },
+  "private": true
 }
