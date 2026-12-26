@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "caption-layout",
+  "scenario": "Select center, increase28, toggle dark; text unchanged, observe style and summary.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "20 PX · LEFT"
+    },
+    {
+      "kind": "count",
+      "selector": "#caption",
+      "expected": 1
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "center"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "20 PX · CENTER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "28"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "28 PX · CENTER"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#dark"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "28 PX · CENTER"
+        },
+        {
+          "kind": "count",
+          "selector": "#caption",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#align",
+        "value": "right"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "28 PX · RIGHT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#dark"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "28 PX · RIGHT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#size",
+        "value": "16"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "16 PX · RIGHT"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
