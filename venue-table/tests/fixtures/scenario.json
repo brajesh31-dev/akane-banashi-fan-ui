@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "venue-table",
+  "scenario": "negative and invalid",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LIVE RESULT"
+    },
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "4 spare places"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#guests",
+        "value": "26"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "-2 spare places"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tables",
+        "value": "31"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "\u2014"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Enter whole numbers within the labeled limits"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#tables",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "-2 spare places"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#guests",
+        "value": "24"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0 spare places"
+        }
+      ]
+    }
+  ]
+}
