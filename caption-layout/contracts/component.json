@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "caption-layout",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "caption-layout.js",
+    "style": "caption-layout.css",
+    "art": "assets/caption-layout.webp",
+    "sha256": {
+      "index.html": "4ffcd5a4caaa8323a2067bd5ff96f083c12dce3c1e97d5f1ddeee527b8848c6d",
+      "caption-layout.js": "86923cb2e110a8cbd701e3756cd320ce3c30b4e65c51b9fc4539bed33088c220",
+      "caption-layout.css": "e414b817f2ea067605837273b7a5ee6ae782b5b81582a6aadd40271ca5a95ddb"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-caption-layout",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#size",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "16–32 default20",
+      "markupAttributes": {
+        "id": "size",
+        "type": "range",
+        "min": "16",
+        "max": "32",
+        "value": "20"
+      }
+    },
+    {
+      "selector": "#align",
+      "domType": "HTMLSelectElement",
+      "event": "input",
+      "behavior": "left/center/right",
+      "markupAttributes": {
+        "id": "align"
+      }
+    },
+    {
+      "selector": "#dark",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Toggle dark theme",
+      "markupAttributes": {
+        "id": "dark",
+        "type": "checkbox"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#caption",
+      "domType": "HTMLDivElement",
+      "state": "Fixed text with fontSize, textAlign, background and color styles",
+      "markupAttributes": {
+        "id": "caption",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n PX · ALIGN",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native size16–32 default20, select left/center/right default left and dark checkbox unchecked. Native input writes style.fontSize value px, textAlign selected, background dark #182332 or light #fff9e8, foreground dark #fff or light #25364c. Summary size PX · uppercase alignment. Fixed original generic caption text unchanged. No text editing, timed caption stream, recording, audio, export or actual accessibility measurement.",
+  "boundary": "Fictional local typography only; no captured dialogue, transcription, audio, actual access promise or network."
+}
