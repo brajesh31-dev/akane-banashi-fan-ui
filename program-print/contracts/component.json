@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "program-print",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "program-print.js",
+    "style": "program-print.css",
+    "art": "assets/program-print.webp",
+    "sha256": {
+      "index.html": "301bf0c31b1cad444e4f0211b16e39b4459143312089b2a6e02a6059a70b651d",
+      "program-print.js": "849ffbfce926efaf9c8d4b606cb0dea6b46b63e553d470f655ddb6467a8f68db",
+      "program-print.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-program-print",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#pages",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "1–60 default8",
+      "markupAttributes": {
+        "id": "pages",
+        "type": "number",
+        "min": "1",
+        "max": "60",
+        "step": "1",
+        "value": "8"
+      }
+    },
+    {
+      "selector": "#copies",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "1–300 default20",
+      "markupAttributes": {
+        "id": "copies",
+        "type": "number",
+        "min": "1",
+        "max": "300",
+        "step": "1",
+        "value": "20"
+      }
+    },
+    {
+      "selector": "#sides",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "1–2 default2",
+      "markupAttributes": {
+        "id": "sides",
+        "type": "number",
+        "min": "1",
+        "max": "2",
+        "step": "1",
+        "value": "2"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#result",
+      "domType": "HTMLDivElement",
+      "state": "n sheets or —",
+      "markupAttributes": {
+        "id": "result",
+        "class": "paper display",
+        "aria-live": "polite"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "LIVE RESULT or INVALID",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Per-copy explanation or limits",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native integer pages1–60 default8, copies1–300 default20, sides1–2 default2. Validate integer limits, valid ceil(pages/sides)*copies sheets; round up per copy rather than across combined pages. Invalid => — and INVALID/status limits. Valid summary LIVE RESULT and status one sheet count per copy, no printing. No print dialog, file or real printing.",
+  "boundary": "Fictional paper arithmetic, not actual print job, manufacturing specification, purchasing or cost."
+}
