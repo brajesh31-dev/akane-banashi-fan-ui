@@ -1,0 +1,72 @@
+{
+  "component": "stage-banner",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-stage-banner",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "title": {
+      "tag": "input",
+      "attributes": {
+        "value": "Evening Stories",
+        "maxlength": "36"
+      }
+    },
+    "color": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "#25364c",
+          "label": "Indigo"
+        },
+        {
+          "value": "#a63e33",
+          "label": "Vermilion"
+        }
+      ]
+    },
+    "position": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "center",
+          "label": "center"
+        },
+        {
+          "value": "left",
+          "label": "left"
+        },
+        {
+          "value": "right",
+          "label": "right"
+        }
+      ]
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "banner": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "stage-banner.js",
+  "illustration": "assets/stage-banner.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
