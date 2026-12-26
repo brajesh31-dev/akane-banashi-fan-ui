@@ -1,0 +1,64 @@
+{
+  "component": "venue-table",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-venue-table",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "tables": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "30",
+        "step": "1",
+        "value": "6"
+      }
+    },
+    "seats": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "12",
+        "step": "1",
+        "value": "4"
+      }
+    },
+    "guests": {
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "360",
+        "step": "1",
+        "value": "20"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "result": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper display",
+        "aria-live": "polite"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "venue-table.js",
+  "illustration": "assets/venue-table.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
