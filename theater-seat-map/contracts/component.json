@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "component": "theater-seat-map",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "theater-seat-map.js",
+    "style": "theater-seat-map.css",
+    "art": "assets/theater-seat-map.webp",
+    "sha256": {
+      "index.html": "7eaf60d83d92b90082842c5606ad67854dc292c8457ea5411852ff349196518b",
+      "theater-seat-map.js": "f539a5d4da4be5936b89cb054301d092969657d781284a7785ee29d6621c26a6",
+      "theater-seat-map.css": "b242e46cc38ea622efc0a4be30731700739bd727cc4a5e70f21d7fe48e846bfe"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-theater-seat-map",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#seats",
+      "domType": "HTMLDivElement",
+      "event": "generated click",
+      "behavior": "Available numbered seats, reserved 4 and8 disabled",
+      "markupAttributes": {
+        "id": "seats",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Clear selected set",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#seats",
+      "domType": "HTMLDivElement",
+      "state": "12 toggle buttons with pressed and disabled states",
+      "markupAttributes": {
+        "id": "seats",
+        "class": "grid"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n SELECTED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Twelve numbered native buttons; reserved zero-based indices3 and7 correspond to displayed seats4 and8 disabled. Selected Set starts empty. Available seat click toggles membership, draw sets all aria-pressed values and n SELECTED summary. Clear empties chosen Set, preserves reserved buttons. Reserved guard is native disabled attribute (do not bypass direct handler). No seat allocation or real reservations.",
+  "boundary": "Fictional local seat map only; no real venue access, booking, payment, safe capacity or reservation."
+}
