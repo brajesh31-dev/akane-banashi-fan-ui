@@ -1,0 +1,50 @@
+{
+  "component": "fan-pattern",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-fan-pattern",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "segments": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "3",
+        "max": "15",
+        "value": "7"
+      }
+    },
+    "color": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#a63e33"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "fan": {
+      "tag": "svg",
+      "attributes": {
+        "viewbox": "0 0 300 180",
+        "aria-label": "Decorative folding fan"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "fan-pattern.js",
+  "illustration": "assets/fan-pattern.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
