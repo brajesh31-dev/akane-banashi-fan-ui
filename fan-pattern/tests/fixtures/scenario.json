@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "component": "fan-pattern",
+  "scenario": "eight segments",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "7 SEGMENTS"
+    },
+    {
+      "kind": "count",
+      "selector": "#fan path",
+      "expected": 7
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#segments",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SEGMENTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#fan path",
+          "expected": 8
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#color",
+        "value": "#587c4e"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "8 SEGMENTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#fan path",
+          "expected": 8
+        },
+        {
+          "kind": "attribute",
+          "selector": "#fan path:first-child",
+          "expected": "#587c4e",
+          "name": "fill"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#fan path:nth-child(2)",
+          "expected": "#f8edda",
+          "name": "fill"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#segments",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SEGMENTS"
+        },
+        {
+          "kind": "count",
+          "selector": "#fan path",
+          "expected": 3
+        }
+      ]
+    }
+  ]
+}
