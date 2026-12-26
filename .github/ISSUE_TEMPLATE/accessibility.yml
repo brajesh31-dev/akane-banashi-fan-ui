@@ -1,0 +1,29 @@
+name: Accessibility and native interaction
+description: Report an inaccessible input, result, keyboard path or responsive layout
+title: "[Accessibility]: "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Chapter or gallery path
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Environment and interaction method
+      description: Browser, device, viewport or zoom, keyboard/pointer, assistive technology if used.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Steps, barrier and expected behavior
+      description: Explain which native control or output fails and the impact.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or test limitation
+      description: Share only sanitized reproduction or authorized screenshot; distinguish manual and automated checks.
