@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "component": "cue-duration",
+  "scenario": "Set count3: 155 seconds; count1: 45 seconds even with pause10; invalid count0 gives —.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "210 seconds"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LIVE RESULT"
+    },
+    {
+      "kind": "value",
+      "selector": "#count",
+      "expected": "4"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "155 seconds"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "45 seconds"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        },
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "—"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#count",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "100 seconds"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pause",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "90 seconds"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
