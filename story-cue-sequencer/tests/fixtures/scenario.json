@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "component": "story-cue-sequencer",
+  "scenario": "Select Comic turn, move earlier, set 30 seconds, Start then Next displays cumulative 12s and Comic turn 30s; Undo restores duration.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "55 SEC · 4 CUES"
+    },
+    {
+      "kind": "text",
+      "selector": "#clock",
+      "expected": "Preview stopped"
+    },
+    {
+      "kind": "value",
+      "selector": "#seconds",
+      "expected": "12"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#earlier",
+      "expected": true
+    },
+    {
+      "kind": "disabled",
+      "selector": "#undo",
+      "expected": true
+    },
+    {
+      "kind": "disabled",
+      "selector": "#next",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#cues button",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Select Comic turn"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#seconds",
+          "expected": "15"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#cues button[aria-label=\"Select Comic turn\"]",
+          "attribute": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#earlier"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#cues button:nth-child(2)",
+          "attribute": "aria-label",
+          "expected": "Select Comic turn"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#seconds",
+        "value": "30"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#apply"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "70 SEC · 4 CUES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#start"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#clock",
+          "expected": "0s · Greeting · 12s"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#next",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#next"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#clock",
+          "expected": "12s · Comic turn · 30s"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "55 SEC · 4 CUES"
+        },
+        {
+          "kind": "text",
+          "selector": "#clock",
+          "expected": "Preview stopped"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#next",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#undo"
+      },
+      "expect": [
+        {
+          "kind": "attribute",
+          "selector": "#cues button:nth-child(3)",
+          "attribute": "aria-label",
+          "expected": "Select Comic turn"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#undo",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
