@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "component": "rehearsal-windows",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "rehearsal-windows.js",
+    "style": "rehearsal-windows.css",
+    "art": "assets/rehearsal-windows.webp",
+    "sha256": {
+      "index.html": "d8907a9ce753813f77e84781ef201fcf811c3254c1284c8921993b0d46193f75",
+      "rehearsal-windows.js": "4866ee6162793b1d5cb07eef72f05398e18591169d07a1c8ff17a547e45bd597",
+      "rehearsal-windows.css": "e414b817f2ea067605837273b7a5ee6ae782b5b81582a6aadd40271ca5a95ddb"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-rehearsal-windows",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#slots",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Performer 1 or 2 plus slot toggles one set",
+      "markupAttributes": {
+        "id": "slots"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#windows",
+      "domType": "HTMLDivElement",
+      "state": "Common time cards in fixed order",
+      "markupAttributes": {
+        "id": "windows",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n COMMON",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Fixed ordered slots 09:00,11:00,14:00,16:00. Two local Sets initially performer1 [09:00,14:00], performer2 [11:00,14:00]. Each named button toggles membership of its own performer/slot, updates its aria-pressed without rebuilding input controls; draw computes intersection in original times order, replaces only common cards. Summary n COMMON. No real day, timezone, booking, participant contact, send or persistent data.",
+  "boundary": "Fictional availability puzzle, not actual availability, appointment scheduling or real people."
+}
