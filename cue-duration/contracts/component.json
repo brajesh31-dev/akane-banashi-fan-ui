@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "cue-duration",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "cue-duration.js",
+    "style": "cue-duration.css",
+    "art": "assets/cue-duration.webp",
+    "sha256": {
+      "index.html": "cd84f86139966b17086502c649ddf2211e204e1b36623458bd5630eed6ef2269",
+      "cue-duration.js": "4b7c696288af15985e5c4af07b8e02ab05f62398e968e0335848950b834c4209",
+      "cue-duration.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-cue-duration",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#length",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Seconds per cue 1–600 default45",
+      "markupAttributes": {
+        "id": "length",
+        "type": "number",
+        "min": "1",
+        "max": "600",
+        "step": "1",
+        "value": "45"
+      }
+    },
+    {
+      "selector": "#count",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Repetitions1–20 default4",
+      "markupAttributes": {
+        "id": "count",
+        "type": "number",
+        "min": "1",
+        "max": "20",
+        "step": "1",
+        "value": "4"
+      }
+    },
+    {
+      "selector": "#pause",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Interlude0–120 default10",
+      "markupAttributes": {
+        "id": "pause",
+        "type": "number",
+        "min": "0",
+        "max": "120",
+        "step": "1",
+        "value": "10"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "LIVE RESULT or INVALID",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#result",
+      "domType": "HTMLDivElement",
+      "state": "Calculated seconds or —",
+      "markupAttributes": {
+        "id": "result",
+        "class": "paper display",
+        "aria-live": "polite"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Limits or interludes explanation",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "On native input, read numeric length 1–600, count1–20, interlude0–120; each must be integer in range. Valid result length*count + pause*(count-1) seconds, so pauses occur only between repetitions. Initial45*4+10*3 =210. Invalid result —, summary INVALID and status guidance; valid LIVE RESULT and fixed status. Numeric coercion means an empty pause becomes zero, while empty positive length/count invalid. No timer, playback, external or persistent state.",
+  "boundary": "Fictional arithmetic, not actual performance timing, sound, real schedule or playback."
+}
