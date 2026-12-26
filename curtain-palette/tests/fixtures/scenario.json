@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "component": "curtain-palette",
+  "scenario": "wide neutral bands",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "20 PX STRIPES"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#main",
+        "value": "#556677"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#main",
+          "expected": "#556677"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#stripe",
+        "value": "#ccbbaa"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#stripe",
+          "expected": "#ccbbaa"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "30 PX STRIPES"
+        },
+        {
+          "kind": "value",
+          "selector": "#main",
+          "expected": "#556677"
+        },
+        {
+          "kind": "value",
+          "selector": "#stripe",
+          "expected": "#ccbbaa"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 PX STRIPES"
+        }
+      ]
+    }
+  ]
+}
