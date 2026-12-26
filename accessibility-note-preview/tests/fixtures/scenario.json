@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "component": "accessibility-note-preview",
+  "scenario": "Check captions and quiet, enter invented Local sample only; uncheck step-free; observe remaining services.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1 SAMPLE SERVICES"
+    },
+    {
+      "kind": "text",
+      "selector": "#notice p:first-child",
+      "expected": "Step-free entrance"
+    },
+    {
+      "kind": "count",
+      "selector": "#notice p",
+      "expected": 2
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#captions"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SAMPLE SERVICES"
+        },
+        {
+          "kind": "count",
+          "selector": "#notice p",
+          "expected": 3
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#quiet"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SAMPLE SERVICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#note",
+        "value": "Local sample only"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#notice p:last-child",
+          "expected": "Local sample only"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#step"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SAMPLE SERVICES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notice p:first-child",
+          "expected": "Captioned session"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#captions"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SAMPLE SERVICES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#quiet"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SAMPLE SERVICES"
+        },
+        {
+          "kind": "count",
+          "selector": "#notice p",
+          "expected": 1
+        },
+        {
+          "kind": "text",
+          "selector": "#notice p",
+          "expected": "Local sample only"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
