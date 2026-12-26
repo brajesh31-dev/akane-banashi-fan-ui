@@ -1,0 +1,37 @@
+name: Native control bug
+description: Report a reproducible problem in an existing chapter or the gallery
+title: "[Bug]: "
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and source revision
+      description: Include the chapter slug or gallery and exact commit if available.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproduction
+      description: Use fictional data; explain the native control actions, browser and viewport.
+    validations:
+      required: true
+  - type: textarea
+    id: outcomes
+    attributes:
+      label: Expected and actual behavior
+      description: Include the visible state, result text or sanitized output.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: Verification and environment
+      description: State what has been tested, what is unverified, and any relevant error.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Reporting boundary
+      options:
+        - label: I have removed private data and credentials and am not publicly disclosing a sensitive vulnerability.
+          required: true
