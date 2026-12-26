@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "component": "program-print",
+  "scenario": "Pages7 copies20 sides2 yields80 because four per copy, sides1 gives140, sides3 invalid.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "80 sheets"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LIVE RESULT"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pages",
+        "value": "7"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "80 sheets"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sides",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "140 sheets"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sides",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "—"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#sides",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "80 sheets"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LIVE RESULT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#copies",
+        "value": "1"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "4 sheets"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
