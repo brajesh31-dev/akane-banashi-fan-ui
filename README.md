@@ -236,3 +236,8 @@ Brajesh Kumar is the copyright holder identified in the existing original softwa
 ## Original-code archive preparation
 
 The [audited original-code roster](tools/source-audit.json) includes 24 eligible runtime pairs. Story Cue Sequencer remains in the original illustrated gallery only. All 75 locally prepared archives across three destinations passed offline installations, 288 installed original JS/CSS byte comparisons, and 507 export resolutions. No public npm submission or registry reservation is claimed. See [distribution](docs/DISTRIBUTION.md) and [release readiness](docs/RELEASE.md).
+
+
+## Verified original-code preview distribution
+
+25 public GitHub Packages and 25 named releases (24 eligible controls and umbrella) are available. All 75 release attachments match the expected SHA-256 digests and sizes. See the [exact archive inventory](docs/STAGING-INVENTORY.md), including 50 public npm archives prepared but not submitted. Source, installed-package, CodeQL and live Pages canonical URL checks passed. The illustration-dependent Story Cue Sequencer remains source-gallery-only.
