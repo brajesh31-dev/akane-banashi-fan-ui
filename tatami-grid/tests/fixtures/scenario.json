@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "component": "tatami-grid",
+  "scenario": "two vertical",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 VERTICAL"
+    },
+    {
+      "kind": "count",
+      "selector": "#tiles > button",
+      "expected": 12
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 VERTICAL"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#tiles > button:nth-child(1)",
+          "name": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(8)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 VERTICAL"
+        },
+        {
+          "kind": "count",
+          "selector": "#tiles > button[aria-pressed=\"true\"]",
+          "expected": 2
+        },
+        {
+          "kind": "text",
+          "selector": "#tiles > button:nth-child(8)",
+          "expected": "\u2195"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#tiles > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 VERTICAL"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 VERTICAL"
+        },
+        {
+          "kind": "count",
+          "selector": "#tiles > button[aria-pressed=true]",
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}
