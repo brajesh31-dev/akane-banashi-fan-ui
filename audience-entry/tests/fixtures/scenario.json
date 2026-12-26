@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "component": "audience-entry",
+  "scenario": "Admit A4, B2, C6 shows 4/6/12; Back yields6, then4 then0.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 ADMITTED"
+    },
+    {
+      "kind": "disabled",
+      "selector": "#back",
+      "expected": true
+    },
+    {
+      "kind": "count",
+      "selector": "#queue .row",
+      "expected": 3
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#admit"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 ADMITTED"
+        },
+        {
+          "kind": "text",
+          "selector": "#queue .row:first-child",
+          "expected": "A · 4 guests · Admitted"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#admit"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 ADMITTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#admit"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "12 ADMITTED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#admit",
+          "expected": true
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#back"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 ADMITTED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#admit",
+          "expected": false
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#back"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "4 ADMITTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#back"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 ADMITTED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#back",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
