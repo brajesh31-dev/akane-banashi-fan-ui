@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "component": "ticket-count",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "ticket-count.js",
+    "style": "ticket-count.css",
+    "art": "assets/ticket-count.webp",
+    "sha256": {
+      "index.html": "f33d384ac099a598dfff6601ec53a3b0beb9398053bb041fbe95dbf9b74003dd",
+      "ticket-count.js": "8a4f85c7559deb6169772fcd0e0c6bb6f2e96c69811c5f42cf8a313dd661663e",
+      "ticket-count.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-ticket-count",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#capacity",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "1–300 default100",
+      "markupAttributes": {
+        "id": "capacity",
+        "type": "number",
+        "min": "1",
+        "max": "300",
+        "step": "1",
+        "value": "100"
+      }
+    },
+    {
+      "selector": "#reserved",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "0–300 default24",
+      "markupAttributes": {
+        "id": "reserved",
+        "type": "number",
+        "min": "0",
+        "max": "300",
+        "step": "1",
+        "value": "24"
+      }
+    },
+    {
+      "selector": "#walk",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "0–300 default15",
+      "markupAttributes": {
+        "id": "walk",
+        "type": "number",
+        "min": "0",
+        "max": "300",
+        "step": "1",
+        "value": "15"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#result",
+      "domType": "HTMLDivElement",
+      "state": "Number string, Over capacity or —",
+      "markupAttributes": {
+        "id": "result",
+        "class": "paper display",
+        "aria-live": "polite"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "LIVE RESULT or INVALID",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Sample planning no ticket purchase or limits",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Native whole numbers capacity1–300 default100, reserved0–300 default24, walk0–300 default15. Valid capacity>=reserved+walk yields difference including zero, else Over capacity. Summary LIVE RESULT even valid over capacity; invalid integer/bounds gives — and INVALID/status guidance. Empty reserved/walk coerces zero, empty capacity invalid. No checkout, storage or external service.",
+  "boundary": "Fictional arithmetic only, not real ticket purchase, venue compliance, occupancy safety or reservation."
+}
