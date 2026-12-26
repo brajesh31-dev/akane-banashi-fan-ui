@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "component": "program-border",
+  "scenario": "dashed eight",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "SOLID \u00b7 4 PX"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#style",
+        "value": "dashed"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DASHED \u00b7 4 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#width",
+        "value": "8"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DASHED \u00b7 8 PX"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#ink",
+        "value": "#445566"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DASHED \u00b7 8 PX"
+        },
+        {
+          "kind": "value",
+          "selector": "#ink",
+          "expected": "#445566"
+        },
+        {
+          "kind": "value",
+          "selector": "#width",
+          "expected": "8"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#style",
+        "value": "double"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "DOUBLE \u00b7 8 PX"
+        },
+        {
+          "kind": "value",
+          "selector": "#width",
+          "expected": "8"
+        }
+      ]
+    }
+  ]
+}
