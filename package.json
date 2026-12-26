@@ -48,5 +48,6 @@
     "theater",
     "storytelling",
     "accessibility"
-  ]
+  ],
+  "private": true
 }
