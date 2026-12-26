@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "component": "accessibility-note-preview",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "accessibility-note-preview.js",
+    "style": "accessibility-note-preview.css",
+    "art": "assets/accessibility-note-preview.webp",
+    "sha256": {
+      "index.html": "ae0ac7e8ae0a867bc0ec57471d6ef42b8dd9503f0a02dab096771185c86ae01b",
+      "accessibility-note-preview.js": "b72c8058e2109fc74000fd6535f3f8d61d1fc3d7aa6762bdc075b41ea8239ae0",
+      "accessibility-note-preview.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-accessibility-note-preview",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#step",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Step-free sample default checked",
+      "markupAttributes": {
+        "id": "step",
+        "type": "checkbox",
+        "checked": null
+      }
+    },
+    {
+      "selector": "#captions",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Captioned sample",
+      "markupAttributes": {
+        "id": "captions",
+        "type": "checkbox"
+      }
+    },
+    {
+      "selector": "#quiet",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "Quiet waiting sample",
+      "markupAttributes": {
+        "id": "quiet",
+        "type": "checkbox"
+      }
+    },
+    {
+      "selector": "#note",
+      "domType": "HTMLTextAreaElement",
+      "event": "input",
+      "behavior": "Freeform sample maxlength120",
+      "markupAttributes": {
+        "id": "note",
+        "maxlength": "120"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#notice",
+      "domType": "HTMLDivElement",
+      "state": "One paragraph per selected service plus note",
+      "markupAttributes": {
+        "id": "notice",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n SAMPLE SERVICES",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Three native checkboxes Step-free entrance, Captioned session, Quiet waiting area, initially only Step-free checked. Input on checkbox/textarea reads checked values and creates paragraph per selected sample service in fixed order plus a final literal paragraph for note (maxlength120), including empty note. Count selected services only, not real accessibility. No submit/export, venue inspection or verification.",
+  "boundary": "Fictional sample access notice, not actual services, compliance or access guarantee. No personal health or accessibility request data."
+}
