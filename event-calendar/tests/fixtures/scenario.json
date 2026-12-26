@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "component": "event-calendar",
+  "scenario": "leap day",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "2026-12-24"
+    },
+    {
+      "kind": "text",
+      "selector": "#day",
+      "expected": "24"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": "2028-02-29"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2028-02-29"
+        },
+        {
+          "kind": "text",
+          "selector": "#day",
+          "expected": "29"
+        },
+        {
+          "kind": "value",
+          "selector": "#date",
+          "expected": "2028-02-29"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#date",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "NO DATE"
+        },
+        {
+          "kind": "text",
+          "selector": "#day",
+          "expected": "\u2014"
+        },
+        {
+          "kind": "text",
+          "selector": "#weekday",
+          "expected": ""
+        }
+      ]
+    }
+  ]
+}
