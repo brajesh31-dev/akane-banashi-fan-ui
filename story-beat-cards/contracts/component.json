@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "component": "story-beat-cards",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "story-beat-cards.js",
+    "style": "story-beat-cards.css",
+    "art": "assets/story-beat-cards.webp",
+    "sha256": {
+      "index.html": "1c1bd5781f8f1c06bfd86db6566c784dbff3121e7e150744f2f609e557bbb468",
+      "story-beat-cards.js": "3c40d2bf40fea10b51f7f648915a9856aea5a3c8afd66576df06738007f7d35c",
+      "story-beat-cards.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-story-beat-cards",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#part",
+      "domType": "HTMLSelectElement",
+      "event": "read on Save/Clear",
+      "behavior": "Beginning/Middle/Ending",
+      "markupAttributes": {
+        "id": "part"
+      }
+    },
+    {
+      "selector": "#line",
+      "domType": "HTMLTextAreaElement",
+      "event": "read on Save",
+      "behavior": "maxlength100",
+      "markupAttributes": {
+        "id": "line",
+        "maxlength": "100"
+      }
+    },
+    {
+      "selector": "#save",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Trim and overwrite selected",
+      "markupAttributes": {
+        "id": "save"
+      }
+    },
+    {
+      "selector": "#clear",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Clear selected stored text",
+      "markupAttributes": {
+        "id": "clear"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#beats",
+      "domType": "HTMLDivElement",
+      "state": "Three .card labels and literal text or Blank",
+      "markupAttributes": {
+        "id": "beats",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "n/3 WRITTEN",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Three fixed slots Beginning/Middle/Ending; initially first has local fictional text, others empty. Select native category, textarea maxlength100. Save trims current textarea and stores it at selectedIndex, overwriting existing field including blank. Clear sets selected card to empty but does not clear textarea. Render three cards labeled by part, value or Blank, and count truthy stored parts /3 WRITTEN. Part selection alone does not populate textarea or commit. No drag/reorder, undo, download, dialogue source or persistent save. Use original generic synthetic text only.",
+  "boundary": "Fictional original written sample only; no protected script, copied dialogue, private notes or external communication."
+}
