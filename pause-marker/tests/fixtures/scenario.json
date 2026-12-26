@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "component": "pause-marker",
+  "scenario": "Toggle the fourth token, read 5 SEC ESTIMATE; set pause3, read6; reset returns3 while slider stays3.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "3 SEC ESTIMATE"
+    },
+    {
+      "kind": "count",
+      "selector": "#line button",
+      "expected": 6
+    },
+    {
+      "kind": "value",
+      "selector": "#pause",
+      "expected": "2"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#line button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "5 SEC ESTIMATE"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#line button:nth-child(4)",
+          "attribute": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#pause",
+        "value": "3"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "6 SEC ESTIMATE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#line button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "9 SEC ESTIMATE"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "3 SEC ESTIMATE"
+        },
+        {
+          "kind": "value",
+          "selector": "#pause",
+          "expected": "3"
+        },
+        {
+          "kind": "count",
+          "selector": "#line button[aria-pressed=\"true\"]",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
