@@ -1,0 +1,42 @@
+{
+  "component": "rehearsal-checklist",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-rehearsal-checklist",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "reset": {
+      "tag": "button",
+      "attributes": {}
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "progress": {
+      "tag": "progress",
+      "attributes": {
+        "class": "meter",
+        "max": "4"
+      }
+    },
+    "list": {
+      "tag": "div",
+      "attributes": {}
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "rehearsal-checklist.js",
+  "illustration": "assets/rehearsal-checklist.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
