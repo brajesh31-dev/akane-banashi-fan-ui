@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "component": "ticket-count",
+  "scenario": "Walk30 leaves46, walk76 leaves0, walk77 Over capacity; invalid capacity0 yields —.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#result",
+      "expected": "61"
+    },
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "LIVE RESULT"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#walk",
+        "value": "30"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "46"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#walk",
+        "value": "76"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "0"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#walk",
+        "value": "77"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "Over capacity"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LIVE RESULT"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#capacity",
+        "value": "0"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "—"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "INVALID"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#capacity",
+        "value": "120"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#result",
+          "expected": "19"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "LIVE RESULT"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
