@@ -1,0 +1,56 @@
+{
+  "component": "curtain-palette",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-curtain-palette",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "main": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#a63e33"
+      }
+    },
+    "stripe": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#25364c"
+      }
+    },
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "40",
+        "value": "20"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "swatch": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "curtain-palette.js",
+  "illustration": "assets/curtain-palette.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
