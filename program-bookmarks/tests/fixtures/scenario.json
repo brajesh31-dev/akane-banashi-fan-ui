@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "component": "program-bookmarks",
+  "scenario": "unique sorted pages",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 BOOKMARKS"
+    },
+    {
+      "kind": "count",
+      "selector": "#bookmarks > .row",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "2"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#page",
+          "expected": "2"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKMARKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#bookmarks > .row:first-child strong",
+          "expected": "Page 2"
+        },
+        {
+          "kind": "text",
+          "selector": "#bookmarks > .row:nth-child(2) strong",
+          "expected": "Page 5"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#page",
+        "value": "31"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#page",
+          "expected": "31"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 BOOKMARKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Choose page 1\u201330"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#bookmarks > .row:first-child button"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 BOOKMARKS"
+        },
+        {
+          "kind": "text",
+          "selector": "#bookmarks > .row strong",
+          "expected": "Page 5"
+        }
+      ]
+    }
+  ]
+}
