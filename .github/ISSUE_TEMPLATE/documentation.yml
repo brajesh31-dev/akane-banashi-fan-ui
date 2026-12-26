@@ -1,0 +1,24 @@
+name: Documentation or integration correction
+description: Report an inaccurate or unclear source, setup, verification or distribution guide
+title: "[Docs]: "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Affected documentation path
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Inaccurate or missing guidance
+      description: Quote only the relevant line and identify the affected source evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed correction
+      description: Distinguish existing behavior, requested change and unverified publication status.
+    validations:
+      required: true
