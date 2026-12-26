@@ -1,0 +1,55 @@
+{
+  "component": "calligraphy-proof",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-calligraphy-proof",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "letter": {
+      "tag": "input",
+      "attributes": {
+        "value": "Paper theater",
+        "maxlength": "25"
+      }
+    },
+    "spacing": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "8",
+        "value": "2"
+      }
+    },
+    "vertical": {
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "proof": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper display"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "calligraphy-proof.js",
+  "illustration": "assets/calligraphy-proof.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
