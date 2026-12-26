@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "component": "voice-cue-notes",
+  "scenario": "Add invented Paper cue with a generic note; remove it, then blank note rejects.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 NOTES"
+    },
+    {
+      "kind": "count",
+      "selector": "#notes .card",
+      "expected": 0
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "  Paper cue  "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#note",
+        "value": "  Local sample  "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 NOTES"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card strong",
+          "expected": "Paper cue"
+        },
+        {
+          "kind": "text",
+          "selector": "#notes .card p",
+          "expected": "Local sample"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Remove Paper cue"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#note",
+        "value": "   "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#add"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 NOTES"
+        },
+        {
+          "kind": "text",
+          "selector": "#status",
+          "expected": "Enter cue and note"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
