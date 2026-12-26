@@ -15,5 +15,6 @@
     "type": "git",
     "url": "git+https://github.com/brajesh31-dev/akane-banashi-fan-ui.git",
     "directory": "rehearsal-checklist"
-  }
+  },
+  "private": true
 }
