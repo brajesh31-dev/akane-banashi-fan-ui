@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "component": "stage-banner",
+  "scenario": "neutral banner",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "15 LETTERS"
+    },
+    {
+      "kind": "text",
+      "selector": "#banner",
+      "expected": "Evening Stories"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#title",
+        "value": "Quiet stage"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#banner",
+          "expected": "Quiet stage"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 LETTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#color",
+        "value": "#a63e33"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#color",
+          "expected": "#a63e33"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#position",
+        "value": "left"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 LETTERS"
+        },
+        {
+          "kind": "text",
+          "selector": "#banner",
+          "expected": "Quiet stage"
+        },
+        {
+          "kind": "value",
+          "selector": "#position",
+          "expected": "left"
+        },
+        {
+          "kind": "value",
+          "selector": "#color",
+          "expected": "#a63e33"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#position",
+        "value": "right"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#banner",
+          "expected": "Quiet stage"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "11 LETTERS"
+        },
+        {
+          "kind": "value",
+          "selector": "#position",
+          "expected": "right"
+        }
+      ]
+    }
+  ]
+}
