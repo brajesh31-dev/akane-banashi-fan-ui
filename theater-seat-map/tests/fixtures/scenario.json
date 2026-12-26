@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "component": "theater-seat-map",
+  "scenario": "Toggle seats2 and5, count2, toggle2 again, count1, Clear0 keeps reserved buttons.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0 SELECTED"
+    },
+    {
+      "kind": "count",
+      "selector": "#seats button",
+      "expected": 12
+    },
+    {
+      "kind": "disabled",
+      "selector": "#seats button:nth-child(4)",
+      "expected": true
+    },
+    {
+      "kind": "disabled",
+      "selector": "#seats button:nth-child(8)",
+      "expected": true
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Seat 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SELECTED"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#seats button:nth-child(2)",
+          "attribute": "aria-pressed",
+          "expected": "true"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Seat 5"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 SELECTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Seat 2"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 SELECTED"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 SELECTED"
+        },
+        {
+          "kind": "disabled",
+          "selector": "#seats button:nth-child(4)",
+          "expected": true
+        },
+        {
+          "kind": "disabled",
+          "selector": "#seats button:nth-child(8)",
+          "expected": true
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
