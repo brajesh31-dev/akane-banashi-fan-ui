@@ -50,3 +50,7 @@ node tools/verify-akane-code-packages.mjs --source . --output /tmp/akane-code-on
 ```
 
 The three scope variants produce 75 exact archives (24 controls plus umbrella each): GitHub Packages under `@brajesh31-dev` and locally prepared public npm scopes `@brajesh31-dev`, `@brajesh31`. Offline verification checks actual installed JS/CSS bytes, export resolution and deterministic evidence. The native browser IIFEs require the consumer's matching standalone DOM, not an exported class or custom element. Public npm staging remains deferred.
+
+## Verified release and package evidence
+
+The code-only release from exact source target `809d8e1323a22a9bb9d0d81865fdd28a9682510c` is live in GitHub Packages. All 25 public packages and 25 named prereleases (24 controls and umbrella) have been verified along with 75 attachment hashes and sizes. The [exact inventory](STAGING-INVENTORY.md) records package names and archive digests, source and installed test counts, and 50 prepared public npm archives that have **not** been submitted. All 26 canonical URLs and robots sitemap were verified separately against the live Pages output. Direct CDN testing remains deferred. The original 25-control gallery and artworks are separate from code-only distribution.
