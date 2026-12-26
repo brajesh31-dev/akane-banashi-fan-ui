@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "component": "story-card-match",
+  "scenario": "first matched pair",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/3 MATCHED \u00b7 0 MOVES"
+    },
+    {
+      "kind": "count",
+      "selector": "#deck > button",
+      "expected": 6
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#deck > button:nth-child(1)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#deck > button:nth-child(1)",
+          "expected": "Fan"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/3 MATCHED \u00b7 0 MOVES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#deck > button:nth-child(5)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 MATCHED \u00b7 1 MOVES"
+        },
+        {
+          "kind": "attribute",
+          "selector": "#deck > button:nth-child(1)",
+          "expected": "Card 1 matched",
+          "name": "aria-label"
+        },
+        {
+          "kind": "text",
+          "selector": "#deck > button:nth-child(5)",
+          "expected": "Fan"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#deck > button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#deck > button:nth-child(2)",
+          "expected": "Bell"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#deck > button:nth-child(3)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 MATCHED \u00b7 2 MOVES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#deck > button:nth-child(4)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#deck > button:nth-child(2)",
+          "expected": "?"
+        },
+        {
+          "kind": "text",
+          "selector": "#deck > button:nth-child(4)",
+          "expected": "Bell"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#deck > button:nth-child(2)"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 MATCHED \u00b7 3 MOVES"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/3 MATCHED \u00b7 0 MOVES"
+        },
+        {
+          "kind": "text",
+          "selector": "#deck > button:nth-child(1)",
+          "expected": "?"
+        }
+      ]
+    }
+  ]
+}
