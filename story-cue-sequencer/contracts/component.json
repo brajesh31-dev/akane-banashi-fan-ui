@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "component": "story-cue-sequencer",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "story-cue-sequencer.js",
+    "style": "story-cue-sequencer.css",
+    "art": "assets/story-cue-sequencer.webp",
+    "sha256": {
+      "index.html": "928853c844369f44d5b8bee3e3b1f13adb7efb6a1939ef1716aeb403b920b1ef",
+      "story-cue-sequencer.js": "c9c2274454d5c8d2a6970bed3ffca8353f60a1dbf7778c4588de9ce0bb873543",
+      "story-cue-sequencer.css": "d82540d1ff5167872cbe12e2f140476604355f7a2c39f2c5b5545cc61560bf6f"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-story-cue-sequencer",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": false,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#seconds",
+      "domType": "HTMLInputElement",
+      "event": "read on Apply",
+      "behavior": "number1–120 initial12",
+      "markupAttributes": {
+        "id": "seconds",
+        "type": "number",
+        "min": "1",
+        "max": "120",
+        "value": "12"
+      }
+    },
+    {
+      "selector": "#apply",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Validate and commit chosen duration",
+      "markupAttributes": {
+        "id": "apply"
+      }
+    },
+    {
+      "selector": "#earlier",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Move earlier disabled at start",
+      "markupAttributes": {
+        "id": "earlier"
+      }
+    },
+    {
+      "selector": "#later",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Move later disabled at end",
+      "markupAttributes": {
+        "id": "later"
+      }
+    },
+    {
+      "selector": "#undo",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore edit history",
+      "markupAttributes": {
+        "id": "undo"
+      }
+    },
+    {
+      "selector": "#start",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Manual preview starts first",
+      "markupAttributes": {
+        "id": "start"
+      }
+    },
+    {
+      "selector": "#next",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Manual next disabled stopped or last",
+      "markupAttributes": {
+        "id": "next"
+      }
+    },
+    {
+      "selector": "#stop",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Stop manual preview",
+      "markupAttributes": {
+        "id": "stop"
+      }
+    },
+    {
+      "selector": "#cues",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Select named cue",
+      "markupAttributes": {
+        "id": "cues",
+        "class": "cards"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Total seconds · 4 CUES",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    },
+    {
+      "selector": "#cues",
+      "domType": "HTMLDivElement",
+      "state": "Ordered named buttons, durations and pressed state",
+      "markupAttributes": {
+        "id": "cues",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#stage",
+      "domType": "HTMLDivElement",
+      "state": "Selected or preview cue visual",
+      "markupAttributes": {
+        "id": "stage",
+        "class": "stage"
+      }
+    },
+    {
+      "selector": "#clock",
+      "domType": "HTMLDivElement",
+      "state": "Preview stopped or cumulative previous seconds and cue duration",
+      "markupAttributes": {
+        "id": "clock",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#status",
+      "domType": "HTMLParagraphElement",
+      "state": "Invalid duration, move and undo feedback",
+      "markupAttributes": {
+        "id": "status",
+        "role": "status"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Four fixed local cue IDs ordered initially Greeting, Set the scene, Comic turn, Closing bow; durations 12,20,15,8 seconds, chosen first and preview stopped. Selecting a named cue updates chosen index and re-renders, restoring focus to its current card position. Earlier/later swap selected cue with adjacent item, disabled at ends. Apply commits integer duration 1–120 only; invalid shows Enter 1–120 seconds and leaves model. Successful reorder/duration edits snapshot order, durations, chosen and stop preview. Undo restores last edit, stops preview, and disables when empty. Start chooses index zero; Next advances one manually and disables when stopped or last. Clock is sum of durations of previous ordered cues plus current label and duration; Stop resets preview index to -1. No elapsed timer, sound, speech or automatic progression. Selecting while preview runs changes chosen for editing, current manual preview remains at its prior step until stopped or edit.",
+  "boundary": "Fictional local visual rehearsal model; no copied performance, script or protected dialogue, no recording, voice, music, sound, actual bookings or timing service. CSS hardcodes assets/story-cue-sequencer.webp for stage/card crops; hold source-only, no stripping or rebuilding artwork."
+}
