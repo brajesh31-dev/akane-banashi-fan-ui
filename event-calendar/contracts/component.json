@@ -1,0 +1,46 @@
+{
+  "component": "event-calendar",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-event-calendar",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "date": {
+      "tag": "input",
+      "attributes": {
+        "type": "date",
+        "value": "2026-12-24"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "day": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper display"
+      }
+    },
+    "weekday": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "event-calendar.js",
+  "illustration": "assets/event-calendar.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
