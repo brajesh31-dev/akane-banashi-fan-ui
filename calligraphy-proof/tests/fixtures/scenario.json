@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "component": "calligraphy-proof",
+  "scenario": "neutral vertical proof",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "13 CHARACTERS"
+    },
+    {
+      "kind": "text",
+      "selector": "#proof",
+      "expected": "Paper theater"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#letter",
+        "value": "Quiet desk"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#proof",
+          "expected": "Quiet desk"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#spacing",
+        "value": "6"
+      },
+      "expect": [
+        {
+          "kind": "value",
+          "selector": "#spacing",
+          "expected": "6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#vertical"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#proof",
+          "expected": "Quiet desk"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARACTERS"
+        },
+        {
+          "kind": "value",
+          "selector": "#spacing",
+          "expected": "6"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#vertical"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#proof",
+          "expected": "Quiet desk"
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "10 CHARACTERS"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#letter",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#proof",
+          "expected": ""
+        },
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 CHARACTERS"
+        }
+      ]
+    }
+  ]
+}
