@@ -35,3 +35,7 @@ See [TESTING](TESTING.md) and [DISTRIBUTION](DISTRIBUTION.md).
 ## Named GitHub code-only preview workflow
 
 The manual release workflow requires exact verified main SHA, successful source/type, actual installed archive consumer and gallery workflow gates, and review of both CodeQL languages. It builds 24 eligible original-code control archives plus umbrella, publishes only to GitHub Packages and creates 25 named preview releases with exact archive, JSON evidence and checksum attachments. The evidence records the original audited runtime baseline and exact release target. Verify actual registry public visibility, association, releases and archive digests before declaring publication. Never rerun a partially published release without reconciling prior versions. Public npm staging is deferred.
+
+## Verified release and package evidence
+
+The code-only release from exact source target `809d8e1323a22a9bb9d0d81865fdd28a9682510c` is live in GitHub Packages. All 25 public packages and 25 named prereleases (24 controls and umbrella) have been verified along with 75 attachment hashes and sizes. The [exact inventory](STAGING-INVENTORY.md) records package names and archive digests, source and installed test counts, and 50 prepared public npm archives that have **not** been submitted. All 26 canonical URLs and robots sitemap were verified separately against the live Pages output. Direct CDN testing remains deferred. The original 25-control gallery and artworks are separate from code-only distribution.
