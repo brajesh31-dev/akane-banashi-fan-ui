@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "component": "program-order",
+  "scenario": "Rotate (Paper fan tale first), Reverse (Welcome first), Reset original full order.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "Welcome FIRST"
+    },
+    {
+      "kind": "count",
+      "selector": "#order li",
+      "expected": 4
+    },
+    {
+      "kind": "text",
+      "selector": "#order li:last-child",
+      "expected": "Farewell"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#rotate"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Paper fan tale FIRST"
+        },
+        {
+          "kind": "text",
+          "selector": "#order li:last-child",
+          "expected": "Welcome"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reverse"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Welcome FIRST"
+        },
+        {
+          "kind": "text",
+          "selector": "#order li:nth-child(2)",
+          "expected": "Farewell"
+        },
+        {
+          "kind": "text",
+          "selector": "#order li:last-child",
+          "expected": "Paper fan tale"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "Welcome FIRST"
+        },
+        {
+          "kind": "text",
+          "selector": "#order li:nth-child(2)",
+          "expected": "Paper fan tale"
+        },
+        {
+          "kind": "text",
+          "selector": "#order li:last-child",
+          "expected": "Farewell"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
