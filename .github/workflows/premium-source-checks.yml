@@ -1,0 +1,33 @@
+name: Premium source-only contracts
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: akane-source-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate original source and protected manifests
+        run: |
+          node tools/verify-static.cjs
+          python tools/verify-doc-links.py
+      - name: Validate all 25 native selector declarations
+        run: |
+          npm install --prefix "$RUNNER_TEMP/akane-types" --ignore-scripts --no-audit --no-fund typescript@5.6.3
+          "$RUNNER_TEMP/akane-types/node_modules/.bin/tsc" --noEmit --strict --lib ES2022,DOM --module NodeNext --moduleResolution NodeNext */types/component.d.ts
+      - name: Execute all source contract fixtures
+        run: |
+          npm install --prefix "$RUNNER_TEMP/akane-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
+          "$RUNNER_TEMP/akane-browser/node_modules/.bin/playwright" install --only-shell chromium
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/akane-browser/node_modules/playwright"
+          node tools/verify-native-contracts.cjs
