@@ -1,0 +1,67 @@
+{
+  "component": "program-border",
+  "baseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "package": "@brajesh31-dev/akane-banashi-program-border",
+  "version": "0.1.0",
+  "nativeDOM": true,
+  "exportedMethods": [],
+  "customEvents": [],
+  "controls": {
+    "style": {
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "solid",
+          "label": "solid"
+        },
+        {
+          "value": "double",
+          "label": "double"
+        },
+        {
+          "value": "dashed",
+          "label": "dashed"
+        }
+      ]
+    },
+    "width": {
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "12",
+        "value": "4"
+      }
+    },
+    "ink": {
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#a63e33"
+      }
+    }
+  },
+  "declaredOutputs": {
+    "summary": {
+      "tag": "span",
+      "attributes": {}
+    },
+    "sample": {
+      "tag": "div",
+      "attributes": {
+        "class": "paper"
+      }
+    },
+    "status": {
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  },
+  "runtime": "program-border.js",
+  "illustration": "assets/program-border.webp",
+  "illustrationInRuntime": false,
+  "sourceHasAssetInclusiveManifest": true
+}
