@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "component": "pause-marker",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "pause-marker.js",
+    "style": "pause-marker.css",
+    "art": "assets/pause-marker.webp",
+    "sha256": {
+      "index.html": "80de4e048ebc0925842063432c754ef45e1a236eb5dcec229fe226eafa27500d",
+      "pause-marker.js": "954f442710f6845bb9005c2f6aaca3faa0b02f559e051966609530b8e1f7aeeb",
+      "pause-marker.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-pause-marker",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#line",
+      "domType": "HTMLDivElement",
+      "event": "generated button click",
+      "behavior": "Six token markers",
+      "markupAttributes": {
+        "id": "line",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#pause",
+      "domType": "HTMLInputElement",
+      "event": "input",
+      "behavior": "1–5 seconds default2",
+      "markupAttributes": {
+        "id": "pause",
+        "type": "range",
+        "min": "1",
+        "max": "5",
+        "value": "2"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Clear all marks only",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#line",
+      "domType": "HTMLDivElement",
+      "state": "Six native buttons with aria-pressed and marked bar",
+      "markupAttributes": {
+        "id": "line",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "3 + selected count × pause SEC ESTIMATE",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Fixed six original generic text-token buttons, local Set of marked indices initially empty. Button toggles position, sets aria-pressed and appends visual bar to marked token text. Native pause range 1–5 default2 seconds; summary = 3 baseline + mark count * slider value SEC ESTIMATE. Estimate is a toy arithmetic value, not real passage length or measured speech. Reset clears marks only, preserves slider; redraw updates existing buttons, no automatic playback or sound.",
+  "boundary": "Invented local visual text-marker toy; no recording, sound, audio synthesis, voice, timing medical/actual performance assessment or external actions."
+}
