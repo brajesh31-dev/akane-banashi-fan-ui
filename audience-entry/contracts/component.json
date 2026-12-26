@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "component": "audience-entry",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "audience-entry.js",
+    "style": "audience-entry.css",
+    "art": "assets/audience-entry.webp",
+    "sha256": {
+      "index.html": "137f629539fb9014630083b03c35a913c623229a5a4473bc070db0a184f1348d",
+      "audience-entry.js": "795fd95a99ca7db483b46c31e040ddc9a6adaf72ef5b77b215946134a061f9d7",
+      "audience-entry.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-audience-entry",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#admit",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Admit next group",
+      "markupAttributes": {
+        "id": "admit"
+      }
+    },
+    {
+      "selector": "#back",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Return latest group to waiting",
+      "markupAttributes": {
+        "id": "back"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#queue",
+      "domType": "HTMLDivElement",
+      "state": "Three group rows named Admitted or Waiting",
+      "markupAttributes": {
+        "id": "queue",
+        "class": "cards"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "Guest sum + ADMITTED",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Fixed local groups A4, B2, C6 guests. State prefix length n=0. Admit increments, Back decrements, native disabled endpoints n3 and n0. Rows show group name/guests and Admitted if i<n else Waiting. Summary guest sum of admitted prefix not group count. No arbitrary group reordering, storage or real admissions.",
+  "boundary": "Fictional symbolic groups; no real attendee list, security or actual venue access or safety advice."
+}
