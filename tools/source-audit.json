@@ -1,0 +1,1039 @@
+{
+  "schemaVersion": 1,
+  "sourceBaseline": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "repo": "brajesh31-dev/akane-banashi-fan-ui",
+  "version": "0.1.0",
+  "licenseSha256": "64a59b9f52f8112bb3668af9b046934731ff0bf0db70ac0851e188afa32d13ae",
+  "umbrellaBaseName": "akane-banashi-fan-ui",
+  "currentControls": 25,
+  "held": [
+    {
+      "slug": "story-cue-sequencer",
+      "reasons": [
+        "CSS includes url(assets/story-cue-sequencer.webp), an excluded fan-inspired artwork dependency used by the original sequencer UI. Original JS/CSS are held, not rewritten or distributed without that visual contract."
+      ],
+      "sourceFiles": {
+        "story-cue-sequencer/story-cue-sequencer.js": "c9c2274454d5c8d2a6970bed3ffca8353f60a1dbf7778c4588de9ce0bb873543",
+        "story-cue-sequencer/story-cue-sequencer.css": "d82540d1ff5167872cbe12e2f140476604355f7a2c39f2c5b5545cc61560bf6f"
+      }
+    }
+  ],
+  "eligible": [
+    {
+      "slug": "cue-duration",
+      "baseName": "akane-banashi-cue-duration",
+      "description": "Calculate the full running time of a fictional set from repetitions and interludes.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "length",
+          "element": "input",
+          "type": "number",
+          "value": "45",
+          "min": "1",
+          "max": "600",
+          "step": "1"
+        },
+        {
+          "id": "count",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "20",
+          "step": "1"
+        },
+        {
+          "id": "pause",
+          "element": "input",
+          "type": "number",
+          "value": "10",
+          "min": "0",
+          "max": "120",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "cue-duration/cue-duration.js": "4b7c696288af15985e5c4af07b8e02ab05f62398e968e0335848950b834c4209",
+        "cue-duration/cue-duration.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "rehearsal-windows",
+      "baseName": "akane-banashi-rehearsal-windows",
+      "description": "Find common sample rehearsal windows by selecting two performers’ available slots.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "windows",
+          "element": "div"
+        },
+        {
+          "id": "slots",
+          "element": "div"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "rehearsal-windows/rehearsal-windows.js": "4866ee6162793b1d5cb07eef72f05398e18591169d07a1c8ff17a547e45bd597",
+        "rehearsal-windows/rehearsal-windows.css": "e414b817f2ea067605837273b7a5ee6ae782b5b81582a6aadd40271ca5a95ddb"
+      }
+    },
+    {
+      "slug": "story-beat-cards",
+      "baseName": "akane-banashi-story-beat-cards",
+      "description": "Draft a three-part original story on labeled scene cards; edit and clear individually.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "beats",
+          "element": "div"
+        },
+        {
+          "id": "part",
+          "element": "select",
+          "options": [
+            {
+              "value": "Beginning",
+              "selected": false
+            },
+            {
+              "value": "Middle",
+              "selected": false
+            },
+            {
+              "value": "Ending",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "line",
+          "element": "textarea",
+          "maxlength": "100"
+        },
+        {
+          "id": "save",
+          "element": "button"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "story-beat-cards/story-beat-cards.js": "3c40d2bf40fea10b51f7f648915a9856aea5a3c8afd66576df06738007f7d35c",
+        "story-beat-cards/story-beat-cards.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "pause-marker",
+      "baseName": "akane-banashi-pause-marker",
+      "description": "Place pause markers on an original narrated line and calculate its estimated reading time.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "line",
+          "element": "div"
+        },
+        {
+          "id": "pause",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "1",
+          "max": "5"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "pause-marker/pause-marker.js": "954f442710f6845bb9005c2f6aaca3faa0b02f559e051966609530b8e1f7aeeb",
+        "pause-marker/pause-marker.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+      }
+    },
+    {
+      "slug": "voice-cue-notes",
+      "baseName": "akane-banashi-voice-cue-notes",
+      "description": "Keep editable original delivery cue notes and download plain text for rehearsal.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notes",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Greeting"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "initialText": "Warm welcome"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "voice-cue-notes/voice-cue-notes.js": "b27e1771642e17532c7977e376bd72cd7b67148f0bc9c0ccc79ed684b98db585",
+        "voice-cue-notes/voice-cue-notes.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+      }
+    },
+    {
+      "slug": "program-order",
+      "baseName": "akane-banashi-program-order",
+      "description": "Order a fictional program and switch the first and last act without duplicating entries.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "order",
+          "element": "ol"
+        },
+        {
+          "id": "rotate",
+          "element": "button"
+        },
+        {
+          "id": "reverse",
+          "element": "button"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "program-order/program-order.js": "8c37ab63862a664bd12b176d9a21f4006344c54fa535fe6f04c9ec482a13269b",
+        "program-order/program-order.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "theater-seat-map",
+      "baseName": "akane-banashi-theater-seat-map",
+      "description": "Select sample seats on a small stage-facing map; reserved positions cannot be changed.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "seats",
+          "element": "div"
+        },
+        {
+          "id": "clear",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "theater-seat-map/theater-seat-map.js": "f539a5d4da4be5936b89cb054301d092969657d781284a7785ee29d6621c26a6",
+        "theater-seat-map/theater-seat-map.css": "b242e46cc38ea622efc0a4be30731700739bd727cc4a5e70f21d7fe48e846bfe"
+      }
+    },
+    {
+      "slug": "ticket-count",
+      "baseName": "akane-banashi-ticket-count",
+      "description": "Find sample remaining ticket capacity after reservations and walk-ins.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "capacity",
+          "element": "input",
+          "type": "number",
+          "value": "100",
+          "min": "1",
+          "max": "300",
+          "step": "1"
+        },
+        {
+          "id": "reserved",
+          "element": "input",
+          "type": "number",
+          "value": "24",
+          "min": "0",
+          "max": "300",
+          "step": "1"
+        },
+        {
+          "id": "walk",
+          "element": "input",
+          "type": "number",
+          "value": "15",
+          "min": "0",
+          "max": "300",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "ticket-count/ticket-count.js": "8a4f85c7559deb6169772fcd0e0c6bb6f2e96c69811c5f42cf8a313dd661663e",
+        "ticket-count/ticket-count.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "audience-entry",
+      "baseName": "akane-banashi-audience-entry",
+      "description": "Mark fictional queue groups admitted and return a group to waiting.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "queue",
+          "element": "div"
+        },
+        {
+          "id": "admit",
+          "element": "button"
+        },
+        {
+          "id": "back",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "audience-entry/audience-entry.js": "795fd95a99ca7db483b46c31e040ddc9a6adaf72ef5b77b215946134a061f9d7",
+        "audience-entry/audience-entry.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+      }
+    },
+    {
+      "slug": "program-print",
+      "baseName": "akane-banashi-program-print",
+      "description": "Calculate printed sheets for a sample double- or single-sided program.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "pages",
+          "element": "input",
+          "type": "number",
+          "value": "8",
+          "min": "1",
+          "max": "60",
+          "step": "1"
+        },
+        {
+          "id": "copies",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "1",
+          "max": "300",
+          "step": "1"
+        },
+        {
+          "id": "sides",
+          "element": "input",
+          "type": "number",
+          "value": "2",
+          "min": "1",
+          "max": "2",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "program-print/program-print.js": "849ffbfce926efaf9c8d4b606cb0dea6b46b63e553d470f655ddb6467a8f68db",
+        "program-print/program-print.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+      }
+    },
+    {
+      "slug": "accessibility-note-preview",
+      "baseName": "akane-banashi-accessibility-note-preview",
+      "description": "Compose an informational theater access notice from sample services and a free-form note.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "notice",
+          "element": "div"
+        },
+        {
+          "id": "step",
+          "element": "input",
+          "type": "checkbox",
+          "checked": true
+        },
+        {
+          "id": "captions",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "quiet",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "note",
+          "element": "textarea",
+          "maxlength": "120"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "accessibility-note-preview/accessibility-note-preview.js": "b72c8058e2109fc74000fd6535f3f8d61d1fc3d7aa6762bdc075b41ea8239ae0",
+        "accessibility-note-preview/accessibility-note-preview.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "caption-layout",
+      "baseName": "akane-banashi-caption-layout",
+      "description": "Preview sample caption contrast, text size and alignment without altering the original dialogue.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "caption",
+          "element": "div"
+        },
+        {
+          "id": "size",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "16",
+          "max": "32"
+        },
+        {
+          "id": "align",
+          "element": "select",
+          "options": [
+            {
+              "value": "left",
+              "selected": false
+            },
+            {
+              "value": "center",
+              "selected": false
+            },
+            {
+              "value": "right",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "dark",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "caption-layout/caption-layout.js": "86923cb2e110a8cbd701e3756cd320ce3c30b4e65c51b9fc4539bed33088c220",
+        "caption-layout/caption-layout.css": "e414b817f2ea067605837273b7a5ee6ae782b5b81582a6aadd40271ca5a95ddb"
+      }
+    },
+    {
+      "slug": "calligraphy-proof",
+      "baseName": "akane-banashi-calligraphy-proof",
+      "description": "Preview original lettering with different spacing and line direction on a paper proof.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "proof",
+          "element": "div"
+        },
+        {
+          "id": "letter",
+          "element": "input",
+          "value": "Paper theater",
+          "maxlength": "25"
+        },
+        {
+          "id": "spacing",
+          "element": "input",
+          "type": "range",
+          "value": "2",
+          "min": "0",
+          "max": "8"
+        },
+        {
+          "id": "vertical",
+          "element": "input",
+          "type": "checkbox"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "calligraphy-proof/calligraphy-proof.js": "346fa1e8d7878a603f2c6d4db90cc6650f65070f995d67df1efd1d3986885d50",
+        "calligraphy-proof/calligraphy-proof.css": "8e91a19cbe289cc6ef24ce986811829616dcd21b89fca0aefa6be866db1e11ca"
+      }
+    },
+    {
+      "slug": "curtain-palette",
+      "baseName": "akane-banashi-curtain-palette",
+      "description": "Choose stage curtain colors and stripe widths to produce a live woven swatch.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "swatch",
+          "element": "div"
+        },
+        {
+          "id": "main",
+          "element": "input",
+          "type": "color",
+          "value": "#a63e33"
+        },
+        {
+          "id": "stripe",
+          "element": "input",
+          "type": "color",
+          "value": "#25364c"
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "20",
+          "min": "5",
+          "max": "40"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "curtain-palette/curtain-palette.js": "b9a359722d3a3d8d9f96c4296c693507888bc03dd40c566c4a30f51dc194cb2c",
+        "curtain-palette/curtain-palette.css": "c0d4c746389b44f5b15fd381564d67a1a68d51dec910f697d0e4acf24927a7fc"
+      }
+    },
+    {
+      "slug": "tatami-grid",
+      "baseName": "akane-banashi-tatami-grid",
+      "description": "Toggle decorative tatami tiles between two directions and count the layout.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "tiles",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "tatami-grid/tatami-grid.js": "1f023e06ca60dacdd647780cf437a892e5506e6ccaa24989673951ee4a445701",
+        "tatami-grid/tatami-grid.css": "46003575f71fc28322cc1e2bd10b9e926dde64bc95aa2f7fe193027e11a5d012"
+      }
+    },
+    {
+      "slug": "fan-pattern",
+      "baseName": "akane-banashi-fan-pattern",
+      "description": "Decorate a folding fan with a programmable number of paper segments and alternating colors.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "fan",
+          "element": "svg",
+          "viewbox": "0 0 300 180",
+          "aria-label": "Decorative folding fan"
+        },
+        {
+          "id": "segments",
+          "element": "input",
+          "type": "range",
+          "value": "7",
+          "min": "3",
+          "max": "15"
+        },
+        {
+          "id": "color",
+          "element": "input",
+          "type": "color",
+          "value": "#a63e33"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "fan-pattern/fan-pattern.js": "edaf7a08be8c9d166b4a1a9cdee5cad502b44eff53160ea33815276ec05e71ad",
+        "fan-pattern/fan-pattern.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "program-border",
+      "baseName": "akane-banashi-program-border",
+      "description": "Compose a print border with line style, width and ink color.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "sample",
+          "element": "div"
+        },
+        {
+          "id": "style",
+          "element": "select",
+          "options": [
+            {
+              "value": "solid",
+              "selected": false
+            },
+            {
+              "value": "double",
+              "selected": false
+            },
+            {
+              "value": "dashed",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "width",
+          "element": "input",
+          "type": "range",
+          "value": "4",
+          "min": "2",
+          "max": "12"
+        },
+        {
+          "id": "ink",
+          "element": "input",
+          "type": "color",
+          "value": "#a63e33"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "program-border/program-border.js": "012d9cf0ac974d81d5b8a84e4ef3c70dfdac7aac28621e01e275351d0f1f90e6",
+        "program-border/program-border.css": "e414b817f2ea067605837273b7a5ee6ae782b5b81582a6aadd40271ca5a95ddb"
+      }
+    },
+    {
+      "slug": "stage-banner",
+      "baseName": "akane-banashi-stage-banner",
+      "description": "Preview an original stage banner with custom title, background and text position.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "banner",
+          "element": "div"
+        },
+        {
+          "id": "title",
+          "element": "input",
+          "value": "Evening Stories",
+          "maxlength": "36"
+        },
+        {
+          "id": "color",
+          "element": "select",
+          "options": [
+            {
+              "value": "#25364c",
+              "selected": false
+            },
+            {
+              "value": "#a63e33",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "position",
+          "element": "select",
+          "options": [
+            {
+              "value": "center",
+              "selected": false
+            },
+            {
+              "value": "left",
+              "selected": false
+            },
+            {
+              "value": "right",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "stage-banner/stage-banner.js": "5a8ad380289974bf0c6083bc1e73a8749600c7668cdfb52640fbcd43b553cfb2",
+        "stage-banner/stage-banner.css": "bb9b0f973a8330f06d12f116b4fab4caabc7be3c0928600f328ab9fbfff4f9a4"
+      }
+    },
+    {
+      "slug": "story-card-match",
+      "baseName": "akane-banashi-story-card-match",
+      "description": "Match the original story symbols in a keyboard-operable memory game.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "deck",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "story-card-match/story-card-match.js": "d47266771f12cb1f4974a4c900d434d640e9e31a374f16d71e443a7b911d79a1",
+        "story-card-match/story-card-match.css": "9ea3804e8ee804b78f657ba0021116a987d415a2644d4a657862102a3e7eef35"
+      }
+    },
+    {
+      "slug": "rehearsal-checklist",
+      "baseName": "akane-banashi-rehearsal-checklist",
+      "description": "Complete sample preparation tasks and view the live progress meter.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "progress",
+          "element": "progress",
+          "max": "4"
+        },
+        {
+          "id": "list",
+          "element": "div"
+        },
+        {
+          "id": "reset",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "rehearsal-checklist/rehearsal-checklist.js": "65cc1859acd36d1d46726f3a589f5b86aa53d9b10d131011e9eb74bb844932e8",
+        "rehearsal-checklist/rehearsal-checklist.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+      }
+    },
+    {
+      "slug": "story-index",
+      "baseName": "akane-banashi-story-index",
+      "description": "Search four original sample tale titles and filter by theme.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "index",
+          "element": "div"
+        },
+        {
+          "id": "search",
+          "element": "input"
+        },
+        {
+          "id": "theme",
+          "element": "select",
+          "options": [
+            {
+              "value": "All",
+              "selected": false
+            },
+            {
+              "value": "Everyday",
+              "selected": false
+            },
+            {
+              "value": "Nature",
+              "selected": false
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "story-index/story-index.js": "7e19611961ebcb057ffad68f414a9a5cbd58c5e57ff5d1043bd6248f5c4040d7",
+        "story-index/story-index.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "event-calendar",
+      "baseName": "akane-banashi-event-calendar",
+      "description": "Choose a fictional program date and see the weekday and day-of-month in the calendar card.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "day",
+          "element": "div"
+        },
+        {
+          "id": "weekday",
+          "element": "div"
+        },
+        {
+          "id": "date",
+          "element": "input",
+          "type": "date",
+          "value": "2026-12-24"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "event-calendar/event-calendar.js": "a33acec3adb9a8c3354469390db3c490126b26f9377a86c6f1b9a93c564b0f0d",
+        "event-calendar/event-calendar.css": "e414b817f2ea067605837273b7a5ee6ae782b5b81582a6aadd40271ca5a95ddb"
+      }
+    },
+    {
+      "slug": "venue-table",
+      "baseName": "akane-banashi-venue-table",
+      "description": "Estimate sample table capacity and spare places from a simple room layout.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "result",
+          "element": "div"
+        },
+        {
+          "id": "tables",
+          "element": "input",
+          "type": "number",
+          "value": "6",
+          "min": "1",
+          "max": "30",
+          "step": "1"
+        },
+        {
+          "id": "seats",
+          "element": "input",
+          "type": "number",
+          "value": "4",
+          "min": "1",
+          "max": "12",
+          "step": "1"
+        },
+        {
+          "id": "guests",
+          "element": "input",
+          "type": "number",
+          "value": "20",
+          "min": "0",
+          "max": "360",
+          "step": "1"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "venue-table/venue-table.js": "c7de47abdb57b648344d47d788e4b1caea7ab946da342ddcdfde0ab33c0227d5",
+        "venue-table/venue-table.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+      }
+    },
+    {
+      "slug": "program-bookmarks",
+      "baseName": "akane-banashi-program-bookmarks",
+      "description": "Choose bookmark pages in a sample program, remove them and export an ordered list.",
+      "requiredDOM": [
+        {
+          "id": "summary",
+          "element": "span"
+        },
+        {
+          "id": "bookmarks",
+          "element": "div"
+        },
+        {
+          "id": "page",
+          "element": "input",
+          "type": "number",
+          "value": "5",
+          "min": "1",
+          "max": "30"
+        },
+        {
+          "id": "add",
+          "element": "button"
+        },
+        {
+          "id": "export",
+          "element": "button"
+        },
+        {
+          "id": "status",
+          "element": "p",
+          "role": "status"
+        }
+      ],
+      "sourceFiles": {
+        "program-bookmarks/program-bookmarks.js": "b7c0577233fe28b147d4e4b2906ba3c496045680078e87e80115b9d7b3971e9f",
+        "program-bookmarks/program-bookmarks.css": "1aaaf4385eee2c6b4d493552c594be3e2005f5101b5602ed2f184bee10af8454"
+      }
+    }
+  ],
+  "documentationDefaultPolicy": "Host DOM requirements describe native elements, IDs, option domains and neutral example defaults. Free text is ordinary fictional theater/craft data, not franchise names, dialogue, lyrics or audio. Archived JS/CSS bytes stay unchanged."
+}
