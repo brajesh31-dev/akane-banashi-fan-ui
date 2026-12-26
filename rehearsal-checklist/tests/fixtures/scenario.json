@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "component": "rehearsal-checklist",
+  "scenario": "two ready",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "0/4 READY"
+    },
+    {
+      "kind": "count",
+      "selector": "#list input",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#list label:nth-child(1) input"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 READY"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 1
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#list label:nth-child(4) input"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/4 READY"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#list label:nth-child(1) input"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/4 READY"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#reset"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0/4 READY"
+        },
+        {
+          "kind": "count",
+          "selector": "#list input:checked",
+          "expected": 0
+        }
+      ]
+    }
+  ]
+}
