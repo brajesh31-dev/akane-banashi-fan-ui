@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "component": "program-order",
+  "baselineCommit": "dd0ac56ad43bc72786c7080d15126d63851438eb",
+  "source": {
+    "entry": "index.html",
+    "script": "program-order.js",
+    "style": "program-order.css",
+    "art": "assets/program-order.webp",
+    "sha256": {
+      "index.html": "a408fc4eff4fe136bd5454abae01c220c49fea7adbbb338c79a0e1a829bdd49b",
+      "program-order.js": "8c37ab63862a664bd12b176d9a21f4006344c54fa535fe6f04c9ec482a13269b",
+      "program-order.css": "4b90cb9d985d4e149d628e997ba5afb09c5f4fa41dd3ae4c8bb81a1dcdff3aa5"
+    }
+  },
+  "package": {
+    "name": "@brajesh31-dev/akane-banashi-program-order",
+    "version": "0.1.0",
+    "sourceIsIllustrated": true,
+    "codeOnlyCandidate": true,
+    "availability": "conditional, not verified publication"
+  },
+  "controls": [
+    {
+      "selector": "#rotate",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Move first to end",
+      "markupAttributes": {
+        "id": "rotate"
+      }
+    },
+    {
+      "selector": "#reverse",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Reverse entire current order",
+      "markupAttributes": {
+        "id": "reverse"
+      }
+    },
+    {
+      "selector": "#reset",
+      "domType": "HTMLButtonElement",
+      "event": "click",
+      "behavior": "Restore initial order",
+      "markupAttributes": {
+        "id": "reset"
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "selector": "#order",
+      "domType": "HTMLOListElement",
+      "state": "Ordered li elements",
+      "markupAttributes": {
+        "id": "order",
+        "class": "paper"
+      }
+    },
+    {
+      "selector": "#summary",
+      "domType": "HTMLSpanElement",
+      "state": "First title + FIRST",
+      "markupAttributes": {
+        "id": "summary"
+      }
+    }
+  ],
+  "customEvents": [],
+  "runtimeExports": [],
+  "stateLifetime": "document-local; reload resets",
+  "model": "Fixed initial Welcome, Paper fan tale, Interlude, Farewell. Rotate moves first to end. Reverse reverses the entire current list, not merely swapping first and last acts; each item remains unique. Reset restores original array. Render ordered list of literal titles and summary first title FIRST. No editing, scheduling, export or saved program.",
+  "boundary": "Fictional original sample program names, no real performance schedule, booking, narration or sound."
+}
