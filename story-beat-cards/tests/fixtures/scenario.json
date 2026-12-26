@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "component": "story-beat-cards",
+  "scenario": "Select Middle, type an invented paper scene label, save: two written; Clear returns one.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1/3 WRITTEN"
+    },
+    {
+      "kind": "count",
+      "selector": "#beats .card",
+      "expected": 3
+    },
+    {
+      "kind": "text",
+      "selector": "#beats .card:nth-child(2) p",
+      "expected": "Blank"
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#part",
+        "value": "Middle"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#line",
+        "value": "  Paper scene  "
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 WRITTEN"
+        },
+        {
+          "kind": "text",
+          "selector": "#beats .card:nth-child(2) p",
+          "expected": "Paper scene"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#line",
+        "value": "New sample"
+      },
+      "expect": []
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#save"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2/3 WRITTEN"
+        },
+        {
+          "kind": "text",
+          "selector": "#beats .card:nth-child(2) p",
+          "expected": "New sample"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "click",
+        "selector": "#clear"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1/3 WRITTEN"
+        },
+        {
+          "kind": "text",
+          "selector": "#beats .card:nth-child(2) p",
+          "expected": "Blank"
+        },
+        {
+          "kind": "value",
+          "selector": "#line",
+          "expected": "New sample"
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
