@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "component": "rehearsal-windows",
+  "scenario": "Toggle performer2 09:00 to make two common slots; toggle performer1 14:00 off and common count one.",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "1 COMMON"
+    },
+    {
+      "kind": "text",
+      "selector": "#windows .card",
+      "expected": "14:00"
+    },
+    {
+      "kind": "count",
+      "selector": "#slots button",
+      "expected": 8
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "named",
+        "name": "Performer 2 09:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 COMMON"
+        },
+        {
+          "kind": "text",
+          "selector": "#windows .card:first-child",
+          "expected": "09:00"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Performer 1 14:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 COMMON"
+        },
+        {
+          "kind": "text",
+          "selector": "#windows .card",
+          "expected": "09:00"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "named",
+        "name": "Performer 2 09:00"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 COMMON"
+        },
+        {
+          "kind": "count",
+          "selector": "#windows .card",
+          "expected": 0
+        }
+      ]
+    }
+  ],
+  "evidence": "source-derived expected values; actual browser verification pending"
+}
