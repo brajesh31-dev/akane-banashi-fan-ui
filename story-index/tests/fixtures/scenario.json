@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "component": "story-index",
+  "scenario": "nature moon",
+  "initial": [
+    {
+      "kind": "text",
+      "selector": "#summary",
+      "expected": "4 STORIES"
+    },
+    {
+      "kind": "count",
+      "selector": "#index > .card",
+      "expected": 4
+    }
+  ],
+  "steps": [
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#theme",
+        "value": "Nature"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 STORIES"
+        },
+        {
+          "kind": "count",
+          "selector": "#index > .card",
+          "expected": 2
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": "moon"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "1 STORIES"
+        },
+        {
+          "kind": "text",
+          "selector": "#index > .card",
+          "expected": "Moonlit Sparrow \u00b7 Nature"
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "select",
+        "selector": "#theme",
+        "value": "Everyday"
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "0 STORIES"
+        },
+        {
+          "kind": "count",
+          "selector": "#index > .card",
+          "expected": 0
+        }
+      ]
+    },
+    {
+      "action": {
+        "kind": "fill",
+        "selector": "#search",
+        "value": ""
+      },
+      "expect": [
+        {
+          "kind": "text",
+          "selector": "#summary",
+          "expected": "2 STORIES"
+        }
+      ]
+    }
+  ]
+}
